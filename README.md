@@ -32,20 +32,6 @@ Nothing more.
 
 ---
 
-# Team
-
-<table align="center">
-<tr>
-
-<td align="center" width="50%">
-
-<img src="./ilia.gif" width="220"/>
-
-### Iliya
-
-**Programmer**
-
-</td>
 
 
 
