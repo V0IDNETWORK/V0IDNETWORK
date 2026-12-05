@@ -1,204 +1,145 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=320&color=0:0f172a,30:1a1b27,65:334155,100:7aa2f7&text=V0IDNETWORK&fontColor=c0caf5&fontAlignY=38&fontSize=78&animation=twinkling&desc=Building%20Software%20%E2%80%A2%20Learning%20%E2%80%A2%20Open%20Source&descAlignY=64&descSize=22"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0B0F14,55:17212F,100:334155&text=V0IDNETWORK&fontColor=E6EDF3&fontSize=68&fontAlignY=38&desc=Software%20Engineering%20%E2%80%A2%20Systems%20Research%20%E2%80%A2%20Open%20Source&descAlignY=62&descSize=17" alt="V0IDNETWORK — Software Engineering, Systems Research, Open Source" />
 
-<br>
+<p>
+  <a href="https://github.com/V0IDNETWORK">
+    <img src="https://img.shields.io/badge/GitHub-V0IDNETWORK-161B22?style=for-the-badge&logo=github&logoColor=E6EDF3" alt="GitHub" />
+  </a>
+  <a href="mailto:ilianothingg@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-161B22?style=for-the-badge&logo=gmail&logoColor=E6EDF3" alt="Email" />
+  </a>
+</p>
 
-<a href="https://github.com/V0IDNETWORK">
-<img src="https://img.shields.io/badge/GitHub-V0IDNETWORK-1a1b27?style=for-the-badge&logo=github&logoColor=7aa2f7"/>
-</a>
-
-<img src="https://img.shields.io/badge/Open%20Source-Learning-1a1b27?style=for-the-badge&logo=opensourceinitiative&logoColor=bb9af7"/>
-
-<a href="mailto:ilianothingg@gmail.com">
-<img src="https://img.shields.io/badge/Contact-Email-1a1b27?style=for-the-badge&logo=gmail&logoColor=7aa2f7"/>
-</a>
-
-<br><br>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2800&pause=900&color=7AA2F7&center=true&vCenter=true&width=850&lines=Building+Software;Learning+Every+Day;Open+Source+Projects;Always+1%25"/>
+<p><strong>Understand the system. Engineer the solution. Share the knowledge.</strong></p>
 
 </div>
 
 ---
 
-# About
+## About
 
-**V0IDNETWORK** is a GitHub profile maintained by **Iliya** and **Ehsan**.
+**V0IDNETWORK** is an independent software engineering and open-source initiative maintained by **Iliya Yousfvand**.
 
-We enjoy building software, exploring new technologies, learning how systems work, and sharing our projects through open source.
+The work focuses on understanding how software and networked systems behave, turning technical questions into reproducible experiments, and developing practical tools and applications. Areas of interest include software architecture, systems engineering, networking, Internet resilience, security research, and developer tooling.
 
-Nothing more.
+Projects range from application development and backend services to protocol-oriented experiments and technical utilities. The goal is not simply to make something work, but to understand its design, validate its behavior, document its limitations, and improve it through iteration.
 
----
-
-
-
-
-
-</tr>
-</table>
+**Human reasoning. AI-assisted workflows. Engineering verified by evidence.**
 
 ---
 
-# Currently Learning
+## Engineering Focus
 
-| Area | Progress |
-|------|----------|
-| Backend Development | █░░░░░░░░░ 1% |
-| Networking | █░░░░░░░░░ 1% |
-| Linux | █░░░░░░░░░ 1% |
-| Systems | █░░░░░░░░░ 1% |
-| Security | █░░░░░░░░░ 1% |
-| Open Source | █░░░░░░░░░ 1% |
+| Domain | Focus |
+| --- | --- |
+| **Software Engineering** | Application architecture, maintainable code, modular design, debugging, and testing. |
+| **Systems & Networking** | Network protocols, traffic behavior, connectivity, infrastructure, and Internet resilience. |
+| **Security Research** | Technical analysis, defensive tooling, protocol behavior, and controlled experiments. |
+| **Backend & Infrastructure** | APIs, service integration, databases, containers, deployment, and operational reliability. |
+| **Developer Tools** | Utilities that make technical workflows easier to inspect, automate, and reproduce. |
 
-> We believe there is always more to learn.
-
----
-
-# Tech Stack
-
-### Languages
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=go,rust,python,c,cpp,dart,typescript,javascript&theme=dark"/>
-
-</p>
-
-### Tools
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,postgres,redis,fastapi,flutter,nginx,git&theme=dark"/>
-
-</p>
+Research and security-related experiments are intended for authorized, controlled environments and legitimate analysis.
 
 ---
 
-# Projects
+## Engineering Principles
+
+- **Understand before implementing.** Start with requirements, constraints, interfaces, and failure cases.
+- **Prefer evidence over assumptions.** Validate behavior with tests, measurements, logs, and reproducible examples.
+- **Design for maintainability.** Keep responsibilities clear, components modular, and interfaces explicit.
+- **Treat reliability as a feature.** Consider errors, edge cases, resource usage, and platform differences—not only the happy path.
+- **Document what matters.** Explain setup, architecture, configuration, limitations, and verification steps.
+- **Keep learning in the loop.** Revisit decisions as new evidence and better approaches become available.
+
+### AI as an Engineering Tool
+
+AI is used as an assistant for research, exploration, code review, debugging, and repetitive work—not as a substitute for engineering judgment. Generated code and suggestions must be understood, reviewed, tested, and validated before they are trusted.
+
+---
+
+## Technologies
+
+The technologies below reflect tools used or explored across projects. They are not a claim of equal proficiency in every tool; the stack is selected according to each project's requirements.
+
+<div align="center">
+
+**Languages & Application Development**
+
+<img src="https://skillicons.dev/icons?i=python,dart,flutter,kotlin,java,typescript,javascript&theme=dark" alt="Python, Dart, Flutter, Kotlin, Java, TypeScript, JavaScript" />
+
+<br />
+
+**Platforms & Engineering Tools**
+
+<img src="https://skillicons.dev/icons?i=linux,docker,git,github,vscode,androidstudio&theme=dark" alt="Linux, Docker, Git, GitHub, Visual Studio Code, Android Studio" />
+
+</div>
+
+---
+
+## Work Areas
 
 <table>
-<tr>
-
-<td width="50%">
-
-## 🌐 Networking
-
-Projects related to networking, protocols and infrastructure.
-
-</td>
-
-<td width="50%">
-
-## ⚙️ Software
-
-Applications, APIs and backend development.
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%">
-
-## 🐧 Linux
-
-Experiments, tools and system utilities.
-
-</td>
-
-<td width="50%">
-
-## 🔓 Open Source
-
-Everything we build is shared here.
-
-</td>
-
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Network & Systems</h3>
+      Research and tools involving protocols, connectivity, traffic behavior, and system-level investigation.
+    </td>
+    <td width="50%" valign="top">
+      <h3>Applications & Platforms</h3>
+      Cross-platform applications, backend services, APIs, and practical software products.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Security & Analysis</h3>
+      Defensive security concepts, controlled testing, technical analysis, and reliability-oriented tooling.
+    </td>
+    <td width="50%" valign="top">
+      <h3>Open Source</h3>
+      Reusable tools, experiments, documentation, and selected project source shared with the community.
+    </td>
+  </tr>
 </table>
 
 ---
 
-## GitHub Analytics
+## GitHub Activity
 
-<p align="center">
-
-<img width="49%" src="https://github-stats-extended.vercel.app/api?username=V0IDNETWORK&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=V0IDNETWORK&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img width="80%" src="https://streak-stats.demolab.com?user=V0IDNETWORK&theme=tokyonight&hide_border=true&background=1a1b27&ring=7aa2f7&fire=bb9af7"/>
-
-</p>
-
-<p align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=V0IDNETWORK&theme=tokyo-night&hide_border=true&bg_color=1a1b27&color=7aa2f7&line=bb9af7&point=c0caf5"/>
-
-</p>
-
-<p align="center">
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=V0IDNETWORK&theme=tokyonight"/>
-
-</p>
-
-<p align="center">
-
-<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=V0IDNETWORK&theme=tokyonight"/>
-
-<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=V0IDNETWORK&theme=tokyonight"/>
-
-<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=V0IDNETWORK&theme=tokyonight"/>
-
-</p>
----
-
-# Contributions
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/V0IDNETWORK/V0IDNETWORK/output/github-contribution-grid-snake-dark.svg"/>
-
-</p>
-
----
-
-# Philosophy
+These cards are generated by third-party services. Their availability and displayed statistics may vary.
 
 <div align="center">
 
-> **Always Learning.**
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=V0IDNETWORK&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E6EDF3&text_color=9DA7B3&icon_color=7AA2F7&include_all_commits=true" alt="V0IDNETWORK GitHub statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=V0IDNETWORK&layout=compact&hide_border=true&bg_color=0D1117&title_color=E6EDF3&text_color=9DA7B3" alt="Most used languages" />
 
-> **Always Building.**
+<br />
 
-> **Still 1%.**
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=V0IDNETWORK&bg_color=0D1117&color=9DA7B3&line=7AA2F7&point=E6EDF3&area=true&hide_border=true" alt="V0IDNETWORK contribution activity graph" />
 
 </div>
 
 ---
 
-# Contact
+## Connect
 
 <div align="center">
 
-<a href="https://github.com/V0IDNETWORK">
-<img src="https://img.shields.io/badge/GitHub-V0IDNETWORK-1a1b27?style=for-the-badge&logo=github&logoColor=7aa2f7"/>
-</a>
-
-<a href="mailto:ilianothingg@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-1a1b27?style=for-the-badge&logo=gmail&logoColor=7aa2f7"/>
-</a>
+<a href="https://github.com/V0IDNETWORK">GitHub · @V0IDNETWORK</a>
+&nbsp;&nbsp;•&nbsp;&nbsp;
+<a href="mailto:ilianothingg@gmail.com">Email · ilianothingg@gmail.com</a>
 
 </div>
 
-<br>
+---
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=150&color=0:7aa2f7,40:334155,100:0f172a"/>
+<div align="center">
+
+**Always learning. Always building. Always questioning.**
+
+<sub>Maintained by Iliya Yousfvand · V0IDNETWORK</sub>
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:334155,100:0B0F14" alt="" />
